@@ -1,0 +1,571 @@
+% =====================================================================
+%  EUROPASS-STYLE CV TEMPLATE            Compiler: XeLaTeX (already set)
+%  Example person: Abbas Bouazar (fictional) - replace everything with
+%  your own information.
+% ---------------------------------------------------------------------
+%  HOW TO USE THIS FILE
+%   * All design (fonts, sizes, colours, spacing) is in europasscv.cls.
+%     Do NOT edit that file - only fill the fields below.
+%   * Lines starting with % are comments (ignored). Use them as help.
+%   * Write your info between the { } after each "=".
+%     Leave { } empty if you don't have it -> it is NOT shown in the PDF.
+%   * Every section has an EMPTY block ready to fill (hidden until filled)
+%     and filled EXAMPLE blocks showing how each field looks in the PDF.
+%   * Spacing is automatic: add / remove blocks freely.
+%   * \hr{text}  = RED text. Handy to mark things you still have to check;
+%     remove \hr{ and its closing } when done:  \hr{Paris} -> Paris
+%   * To delete a whole section: delete its \cvsection line and
+%     everything under it until the next  % ===== line.
+%   * Special characters must be written as:  \&  \%  \_  \#  \$
+%   * Photo: upload your picture as photo.jpg (square works best).
+%   * Europass logo (optional): put a file named europass-logo.png in the
+%     project and it is shown top-right on page 1. It is NOT included in
+%     this template - see the README. Without it the CV works the same.
+%   * After editing click "Recompile" (top of the PDF).
+% =====================================================================
+\documentclass{europasscv}
+
+% ---------------- HEADER (top of page 1) ----------------
+% Fill each line. To hide a line, put % at its start.
+% \linkedin / \github / \website take {text shown}{real link}
+% You can add any extra row with:  \headerrow{Label}{value}
+%   e.g. \headerrow{Nationality}{Turkish}
+% Rows appear in the order you write them.
+\name{Abbas Bouazar}
+\phone{(+90) 555 000 0000}
+\email{abbas.bouazar@example.com}
+\linkedin{Abbas Bouazar}{https://www.linkedin.com/in/abbas-bouazar-example/}   % {text shown}{link, format: https://www.linkedin.com/in/...}
+\github{abbas-bouazar}{https://github.com/abbas-bouazar-example}               % {text shown}{link, format: https://github.com/...}
+\website{abbasbouazar.dev}{https://www.example.com}                            % {text shown}{link, format: https://www.example.com}
+\home{Istanbul (Türkiye)}
+\photo{photo.jpg}   % to change photo: upload a new image to the project with the SAME name, or write its new name here
+
+\begin{document}
+\makeheader
+
+% =====================================================================
+\cvsection{ABOUT ME}
+% \aboutme{ one paragraph about you }  - just replace the text inside { }
+\aboutme{Senior Software Engineer with 10+ years of experience designing and running large-scale backend systems. Specialised in distributed systems, cloud-native architecture and payments infrastructure. Leads small teams, mentors engineers and cares about reliability, clean code and measurable impact.}
+
+% =====================================================================
+\cvsection{EDUCATION AND TRAINING}
+% ---- HOW TO FILL: just write your info between the { } after each "=".
+%      Leave { } empty if you don't have it -> that item is NOT shown in the PDF.
+%      * website     : not printed; it makes the university name clickable.
+%      * from / to : start and end date, format MM/YYYY (e.g. 09/2022)
+%        still doing it? write  to = {1}  -> the PDF shows "Current"
+%      * thesis or project : write  Thesis  or  Project
+%        then its title, then (optional) a description of it.
+%      * extra[Label] = {text},  -> prints a line  "Label: text"
+%        Write the label inside [ ] and the text inside { }.
+%        Add as many extra lines as you want, one per line, e.g.
+%          extra[Mathematics] = {Engineering Mathematics, Statistics},
+%          extra[Tools]       = {Python, MATLAB},
+%          extra[Awards]      = {Dean's list 2024},
+%        (inside [ ] write plain text only: no comma, no commands)
+%        Don't need any? delete the extra lines (or leave { } empty).
+%      Keep the comma at the end of every line.
+% ---- TO ADD ANOTHER EDUCATION: copy from "\education{" down to its
+%      closing "}" , paste it under it, and fill it. Newest first.
+% ------------------------------------------------------------------
+% ---- EMPTY EDUCATION (ready to fill - not shown until degree or university is filled):
+\education{
+  degree            = {},
+  university        = {},
+  from              = {},   % format: MM/YYYY  (e.g. 09/2022)
+  to                = {},   % format: MM/YYYY  |  still doing it? write 1 -> shows "Current"
+  city              = {},
+  country           = {},
+  website           = {},   % format: https://www.example.com/...
+  field of study    = {},
+  level in EQF      = {},
+  type of credits   = {},
+  number of credits = {},
+  final grade       = {},
+  thesis or project = {},
+  title of thesis or project       = {},
+  description of thesis or project = {},
+  main subjects     = {},
+  extra[ ]          = {},
+}
+
+\education{
+  degree            = {M.Sc. in Computer Science},
+  university        = {Northbridge Technical University},
+  from              = {09/2012},   % format: MM/YYYY  (e.g. 09/2022)
+  to                = {06/2014},   % format: MM/YYYY  |  still doing it? write 1 -> shows "Current"
+  city              = {Istanbul},
+  country           = {Türkiye},
+  website           = {https://www.example.edu},   % format: https://www.example.com/...
+  field of study    = {Computer Science},
+  level in EQF      = {EQF level 7},
+  type of credits   = {ECTS},
+  number of credits = {120},
+  final grade       = {3.72 / 4.00},
+  thesis or project = {Thesis},
+  title of thesis or project       = {Low-Latency Consensus for Geo-Distributed Key-Value Stores},
+  description of thesis or project = {Designed and benchmarked a Raft variant that cuts cross-region write latency by 35\%.},
+  main subjects     = {Distributed Systems, Advanced Algorithms, Cloud Computing, Database Internals},
+  extra[Tools]      = {Go, C++, Jepsen, Prometheus},
+}
+
+\education{
+  degree            = {B.Sc. in Computer Engineering},
+  university        = {Northbridge Technical University},
+  from              = {09/2008},   % format: MM/YYYY  (e.g. 09/2022)
+  to                = {06/2012},   % format: MM/YYYY  |  still doing it? write 1 -> shows "Current"
+  city              = {Istanbul},
+  country           = {Türkiye},
+  website           = {https://www.example.edu},   % format: https://www.example.com/...
+  field of study    = {Computer Engineering},
+  level in EQF      = {EQF level 6},
+  type of credits   = {ECTS},
+  number of credits = {240},
+  final grade       = {3.45 / 4.00},
+  thesis or project = {Project},
+  title of thesis or project       = {Real-Time Bus Tracking Platform},
+  description of thesis or project = {},
+  main subjects     = {Data Structures, Operating Systems, Computer Networks, Software Engineering},
+}
+
+% =====================================================================
+\cvsection{WORK EXPERIENCE}
+% ---- HOW TO FILL: just write your info between the { } after each "=".
+%      Leave { } empty if you don't have it -> that item is NOT shown in the PDF.
+%      * website : not printed; it makes the company name clickable.
+%      * employment type : write  1  for Full-time,  2  for Part-time
+%                          (empty = not shown)
+%      * work location   : write  1  for On-site -> then fill city and country
+%                          write  2  for Remote  -> "Remote" is shown,
+%                                                   city/country are ignored
+%      * from / to : start and end date, format MM/YYYY (e.g. 09/2022)
+%        still doing it? write  to = {1}  -> the PDF shows "Current"
+%      * duties : write each bullet on its OWN LINE inside the { }.
+%        Press Enter for a new bullet. e.g.
+%          duties = {
+%            First thing I did
+%            Second thing I did
+%          },
+%        (to make one line red:  \hr{text}  on that line)
+%      * areas = {a, b, c},  -> a normal line "Areas: a, b, c" (no bullet),
+%        always printed after the bullets
+%      * extra[Label] = {text},  -> a bullet "Label: text", e.g.
+%          extra[Tools] = {Excel, SAP},
+%        (inside [ ] write plain text only: no comma, no commands)
+%      Keep the comma at the end of every line.
+% ---- TO ADD ANOTHER JOB: fill the EMPTY JOB below, or copy a whole
+%      "\work{ ... }" block and paste it. Newest job first.
+% ------------------------------------------------------------------
+% ---- EMPTY JOB (ready to fill - not shown until company or job title is filled):
+\work{
+  company         = {},
+  website         = {},   % format: https://www.example.com/...
+  job title       = {},
+  employment type = {},   % 1 = Full-time   |   2 = Part-time
+  work location   = {},   % 1 = On-site (then fill city + country)   |   2 = Remote
+  city            = {},
+  country         = {},
+  from            = {},   % format: MM/YYYY  (e.g. 09/2022)
+  to              = {},   % format: MM/YYYY  |  still doing it? write 1 -> shows "Current"
+  duties          = {
+    
+    
+  },
+  areas           = {},
+  extra[ ]        = {},
+}
+
+\work{
+  company         = {Lumen Cloud Systems},
+  website         = {https://www.example.com},   % format: https://www.example.com/...
+  job title       = {Senior Software Engineer},
+  employment type = {1},   % 1 = Full-time   |   2 = Part-time
+  work location   = {1},   % 1 = On-site (then fill city + country)   |   2 = Remote
+  city            = {Istanbul},
+  country         = {Türkiye},
+  from            = {03/2021},   % format: MM/YYYY  (e.g. 09/2022)
+  to              = {1},   % format: MM/YYYY  |  still doing it? write 1 -> shows "Current"
+  duties          = {
+    Lead a team of 6 engineers building the event-streaming platform used by 40+ internal services
+    Redesigned the order pipeline on Kafka and Go, cutting p99 latency from 900 ms to 120 ms
+    Introduced SLOs, tracing and on-call runbooks, reducing production incidents by 45\%
+    Mentor junior engineers and run the weekly architecture review
+  },
+  areas           = {Distributed Systems, Cloud Infrastructure, Team Leadership},
+  extra[Team size] = {6 engineers},
+}
+
+\work{
+  company         = {Vektor Payments},
+  website         = {https://www.example.com},   % format: https://www.example.com/...
+  job title       = {Software Engineer},
+  employment type = {1},   % 1 = Full-time   |   2 = Part-time
+  work location   = {2},   % 1 = On-site (then fill city + country)   |   2 = Remote
+  city            = {},
+  country         = {},
+  from            = {06/2017},   % format: MM/YYYY  (e.g. 09/2022)
+  to              = {02/2021},   % format: MM/YYYY  |  still doing it? write 1 -> shows "Current"
+  duties          = {
+    Built PCI-compliant payment APIs in Java and Spring Boot handling 3M transactions per day
+    Migrated monolith services to Kubernetes on AWS with zero downtime
+    Wrote the fraud-scoring service in Python, saving an estimated 1.2M EUR per year
+  },
+  areas           = {Payments, Backend APIs, Cloud Migration},
+}
+
+\work{
+  company         = {Atlas Labs},
+  website         = {https://www.example.com},   % format: https://www.example.com/...
+  job title       = {Junior Software Engineer},
+  employment type = {2},   % 1 = Full-time   |   2 = Part-time
+  work location   = {1},   % 1 = On-site (then fill city + country)   |   2 = Remote
+  city            = {Ankara},
+  country         = {Türkiye},
+  from            = {07/2014},   % format: MM/YYYY  (e.g. 09/2022)
+  to              = {05/2017},   % format: MM/YYYY  |  still doing it? write 1 -> shows "Current"
+  duties          = {
+    Developed REST services and internal dashboards in Python and React
+    Automated test and release pipelines with Jenkins
+  },
+  areas           = {Web Development, CI/CD},
+}
+
+% =====================================================================
+\cvsection{SKILLS}
+% ---- HOW TO FILL: one group = one \skillgroup{ ... } block.
+%      * title  : the group name (bold line), e.g. {Soft Skills}
+%      * skills : the skills, separated by COMMAS
+%                 -> the " / " between them is added automatically.
+%      Empty { } (or empty \hr{}) is not shown in the PDF.
+%      Keep the comma at the end of every line.
+% ---- TO ADD A SKILL: add  , New skill  inside skills = { }.
+% ---- TO ADD A NEW GROUP: fill the EMPTY GROUP below, or copy a whole
+%      "\skillgroup{ ... }" block and paste it.
+% ------------------------------------------------------------------
+% ---- EMPTY GROUP (ready to fill - not shown until filled):
+\skillgroup{
+  title  = {},
+  skills = {},
+}
+
+\skillgroup{
+  title  = {Programming Languages},
+  skills = {Go, Java, Python, TypeScript, SQL},
+}
+
+\skillgroup{
+  title  = {Backend \& Cloud},
+  skills = {Kubernetes, Docker, AWS, gRPC, Kafka, PostgreSQL, Redis},
+}
+
+\skillgroup{
+  title  = {Engineering Practices},
+  skills = {System Design, CI/CD, Observability, Code Review, Testing},
+}
+
+\skillgroup{
+  title  = {Soft Skills},
+  skills = {Mentoring, Technical Leadership, Communication},
+}
+
+% =====================================================================
+\cvsection{LANGUAGE SKILLS}
+% ---- HOW TO FILL:
+%      * \mothertongue{ }  : your native language(s), e.g. {Persian}
+%                            or {Persian, Turkish}.  Empty -> not shown.
+%      * one \lang{ ... } block = one other language.
+%        levels: A1  A2  B1  B2  C1  C2   (empty level -> not shown)
+%      Keep the comma at the end of every line.
+% ---- TO ADD A LANGUAGE: fill the EMPTY LANGUAGE below, or copy a whole
+%      "\lang{ ... }" block and paste it (above \languagelevels).
+% ---- \languagelevels = the grey "Levels: A1..." note. Keep it last.
+% ------------------------------------------------------------------
+\mothertongue{Persian}
+
+% ---- EMPTY LANGUAGE (ready to fill - not shown until language is filled):
+\lang{
+  language           = {},
+  listening          = {},
+  reading            = {},
+  writing            = {},
+  spoken production  = {},
+  spoken interaction = {},
+}
+
+\lang{
+  language           = {English},
+  listening          = {C1},
+  reading            = {C1},
+  writing            = {C1},
+  spoken production  = {C1},
+  spoken interaction = {C1},
+}
+
+\lang{
+  language           = {Turkish},
+  listening          = {B2},
+  reading            = {B1},
+  writing            = {B1},
+  spoken production  = {B2},
+  spoken interaction = {B2},
+}
+
+\languagelevels
+
+% =====================================================================
+\cvsection{PROJECTS}
+% ---- HOW TO FILL: just write your info between the { } after each "=".
+%      Leave { } empty if you don't have it -> that item is NOT shown in the PDF.
+%      * from / to : start and end date, format MM/YYYY (e.g. 09/2022)
+%        still doing it? write  to = {1}  -> the PDF shows "Current"
+%      * description : the text that comes right after the bold title
+%      * link to project : web address of the project page, e.g. {https://...}
+%        -> the PDF shows a clickable "Link to the Project" (not the address)
+%                      -> shown as a blue "Link:" line
+%      * extra[Label] = {text},  -> an extra line "Label: text", e.g.
+%          extra[Techniques] = {Solvent Extraction, TLC, NMR},
+%        (inside [ ] write plain text only: no comma, no commands)
+%      Keep the comma at the end of every line.
+% ---- TO ADD A PROJECT: fill the EMPTY PROJECT below, or copy a whole
+%      "\project{ ... }" block and paste it. Newest first.
+% ------------------------------------------------------------------
+% ---- EMPTY PROJECT (ready to fill - not shown until title is filled):
+\project{
+  title           = {},
+  from            = {},   % format: MM/YYYY  (e.g. 09/2022)
+  to              = {},   % format: MM/YYYY  |  still doing it? write 1 -> shows "Current"
+  description     = {},
+  link to project = {},   % format: https://www.example.com/...
+  extra[ ]        = {},
+}
+
+\project{
+  title           = {Open-Source Rate Limiter for Go},
+  from            = {01/2023},   % format: MM/YYYY  (e.g. 09/2022)
+  to              = {1},   % format: MM/YYYY  |  still doing it? write 1 -> shows "Current"
+  description     = {A distributed, Redis-backed rate limiting library with sliding-window and token-bucket algorithms; 2k+ GitHub stars.},
+  link to project = {https://github.com/abbas-bouazar-example/ratelimit},   % format: https://www.example.com/...
+  extra[Tech] = {Go, Redis, GitHub Actions},
+}
+
+\project{
+  title           = {Realtime Analytics Dashboard},
+  from            = {04/2020},   % format: MM/YYYY  (e.g. 09/2022)
+  to              = {09/2020},   % format: MM/YYYY  |  still doing it? write 1 -> shows "Current"
+  description     = {Streaming dashboard for payment KPIs built with Kafka, ClickHouse and React, used daily by the finance team.},
+  link to project = {https://www.example.com/analytics-dashboard},   % format: https://www.example.com/...
+}
+
+% =====================================================================
+\cvsection{PUBLICATIONS}
+% ---- HOW TO FILL: just write your info between the { } after each "=".
+%      Leave { } empty if you don't have it -> that item is NOT shown in the PDF.
+%      * date    : year or date of publication, e.g. {2022}
+%      * authors : e.g. {A. Akbari, H. Pejman}
+%      * journal : journal / conference name
+%      * link to publication : web address of the publication page, e.g. {https://...}
+%        -> the PDF shows a clickable "Link to the Publication" (not the address)
+%      * extra[Label] = {text},  -> an extra line "Label: text"
+%        (inside [ ] write plain text only: no comma, no commands)
+%      Keep the comma at the end of every line.
+% ---- TO ADD ONE: fill the EMPTY PUBLICATION below, or copy a whole
+%      "\publication{ ... }" block. No publications? leave them all empty.
+% ------------------------------------------------------------------
+% ---- EMPTY PUBLICATION (not shown until title is filled):
+\publication{
+  title               = {},
+  date                = {},   % format: MM/YYYY  or  YYYY
+  authors             = {},
+  journal             = {},
+  link to publication = {},   % format: https://www.example.com/...
+  extra[ ]            = {},
+}
+
+\publication{
+  title               = {Low-Latency Consensus for Geo-Distributed Key-Value Stores},
+  date                = {2014},   % format: MM/YYYY  or  YYYY
+  authors             = {A. Bouazar, M. Demir},
+  journal             = {Proceedings of the International Conference on Distributed Computing (example)},
+  link to publication = {https://www.example.com/paper},   % format: https://www.example.com/...
+}
+
+% =====================================================================
+\cvsection{CERTIFICATIONS}
+% ---- HOW TO FILL: just write your info between the { } after each "=".
+%      Leave { } empty if you don't have it -> that item is NOT shown in the PDF.
+%      * issuer : who gave the certificate, e.g. {HubSpot Academy}
+%      * date   : e.g. {08/2024}
+%      * description : text after the bold title (Enter = new line)
+%      * mode of learning : write a NUMBER:
+%            1 = Work based      2 = Project based   3 = Presential
+%            4 = Online          5 = Hybrid          6 = Blended
+%            7 = Research-Lab based
+%      * valid until / credential id : optional
+%      * link to certificate : web address where the certificate can be seen
+%        (credential / verify page), e.g. {https://...}
+%        -> the PDF shows a clickable "Link to the Certificate" (not the address)
+%      * extra[Label] = {text},  -> an extra line "Label: text"
+%        (inside [ ] write plain text only: no comma, no commands)
+%      Keep the comma at the end of every line.
+% ---- TO ADD ONE: fill the EMPTY CERTIFICATE below, or copy a whole
+%      "\certification{ ... }" block. Newest first.
+% ------------------------------------------------------------------
+% ---- EMPTY CERTIFICATE (not shown until title is filled):
+\certification{
+  title               = {},
+  issuer              = {},
+  date                = {},   % format: MM/YYYY  or  YYYY
+  description         = {},
+  mode of learning    = {},   % 1 = Work based | 2 = Project based | 3 = Presential | 4 = Online | 5 = Hybrid | 6 = Blended | 7 = Research-Lab based
+  valid until         = {},
+  credential id       = {},
+  link to certificate = {},   % format: https://www.example.com/...
+  extra[ ]            = {},
+}
+
+\certification{
+  title               = {Certified Kubernetes Application Developer (CKAD)},
+  issuer              = {The Linux Foundation},
+  date                = {05/2023},   % format: MM/YYYY  or  YYYY
+  description         = {Designing, building and deploying cloud-native applications on Kubernetes.},
+  mode of learning    = {4},   % 1 = Work based | 2 = Project based | 3 = Presential | 4 = Online | 5 = Hybrid | 6 = Blended | 7 = Research-Lab based
+  valid until         = {05/2026},
+  credential id       = {LF-0000-EXAMPLE},
+  link to certificate = {https://www.example.com/verify/ckad},   % format: https://www.example.com/...
+}
+
+\certification{
+  title               = {Software Architecture Bootcamp},
+  issuer              = {Example Academy},
+  date                = {11/2019},   % format: MM/YYYY  or  YYYY
+  description         = {Twelve-week program on architecture patterns, trade-offs and documentation.},
+  mode of learning    = {5},   % 1 = Work based | 2 = Project based | 3 = Presential | 4 = Online | 5 = Hybrid | 6 = Blended | 7 = Research-Lab based
+  valid until         = {},
+  credential id       = {},
+  link to certificate = {https://www.example.com/certificate/12345},   % format: https://www.example.com/...
+}
+
+% =====================================================================
+\cvsection{HONOURS AND AWARDS}
+% ---- HOW TO FILL: just write your info between the { } after each "=".
+%      Leave { } empty if you don't have it -> that item is NOT shown in the PDF.
+%      * awarding institution : who gave the award
+%      * description : text after the bold title (Enter = new line)
+%      * link to award page : web address of a page that shows the award
+%        (certificate, announcement, news...), e.g. {https://...}
+%        -> the PDF shows a clickable "Link to the Award" (not the address)
+%      * extra[Label] = {text},  -> an extra line "Label: text"
+%        (inside [ ] write plain text only: no comma, no commands)
+%      Keep the comma at the end of every line.
+% ---- TO ADD ONE: fill the EMPTY AWARD below, or copy a whole
+%      "\honour{ ... }" block. Newest first.
+% ------------------------------------------------------------------
+% ---- EMPTY AWARD (not shown until title of honor is filled):
+\honour{
+  title of honor       = {},
+  awarding institution = {},
+  date                 = {},   % format: MM/YYYY  or  YYYY
+  description          = {},
+  link to award page   = {},   % format: https://www.example.com/...
+  extra[ ]             = {},
+}
+
+\honour{
+  title of honor       = {Engineer of the Year},
+  awarding institution = {Lumen Cloud Systems},
+  date                 = {12/2022},   % format: MM/YYYY  or  YYYY
+  description          = {Awarded for leading the event-streaming platform migration.},
+  link to award page   = {https://www.example.com/awards/2022},   % format: https://www.example.com/...
+}
+
+% =====================================================================
+\cvsection{RECOMMENDATIONS}
+% ---- HOW TO FILL: just write your info between the { } after each "=".
+%      Leave { } empty if you don't have it -> that item is NOT shown in the PDF.
+%      * name of recommender : the person who recommends you
+%      * position : their job / workplace
+%      * recommendation text : the recommendation (Enter = new line)
+%      * email / phone : their contact (optional)
+%      * link to recommendation : web address of the recommendation page, e.g. {https://...}
+%        -> the PDF shows a clickable "Link to the Recommendation" (not the address)
+%      * extra[Label] = {text},  -> an extra line "Label: text"
+%        (inside [ ] write plain text only: no comma, no commands)
+%      Keep the comma at the end of every line.
+% ---- TO ADD ONE: fill the EMPTY RECOMMENDATION below, or copy a whole
+%      "\recommendation{ ... }" block.
+% ------------------------------------------------------------------
+% ---- EMPTY RECOMMENDATION (not shown until name of recommender is filled):
+\recommendation{
+  name of recommender    = {},
+  position               = {},
+  recommendation text    = {},
+  email                  = {},
+  phone                  = {},
+  link to recommendation = {},   % format: https://www.example.com/...
+}
+
+\recommendation{
+  name of recommender    = {Dr. Leyla Kaya},
+  position               = {CTO, Lumen Cloud Systems},
+  recommendation text    = {
+    Abbas is one of the strongest engineers I have worked with.
+    He combines deep technical skill with calm, clear leadership.
+  },
+  email                  = {leyla.kaya@example.com},
+  phone                  = {(+90) 555 111 1111},
+  link to recommendation = {https://www.example.com/recommendation},   % format: https://www.example.com/...
+}
+
+% =====================================================================
+\cvsection{VOLUNTEERING}
+% ---- HOW TO FILL: just write your info between the { } after each "=".
+%      Leave { } empty if you don't have it -> that item is NOT shown in the PDF.
+%      * role         : your role (bold), e.g. {Crew Member}
+%      * organisation : where you volunteered
+%      * from / to : start and end date, format MM/YYYY (e.g. 09/2022)
+%        still doing it? write  to = {1}  -> the PDF shows "Current"
+%      * description  : text after the bold role (Enter = new line)
+%      * link to institute : web address of the institute (organisation) page, e.g. {https://...}
+%        -> the PDF shows a clickable "Link to the Institute" (not the address)
+%      * extra[Label] = {text},  -> an extra line "Label: text"
+%        (inside [ ] write plain text only: no comma, no commands)
+%      Keep the comma at the end of every line.
+% ---- TO ADD ONE: fill the EMPTY VOLUNTEERING below, or copy a whole
+%      "\volunteer{ ... }" block. Newest first.
+% ------------------------------------------------------------------
+% ---- EMPTY VOLUNTEERING (not shown until role or organisation is filled):
+\volunteer{
+  role              = {},
+  organisation      = {},
+  from              = {},   % format: MM/YYYY  (e.g. 09/2022)
+  to                = {},   % format: MM/YYYY  |  still doing it? write 1 -> shows "Current"
+  description       = {},
+  link to institute = {},   % format: https://www.example.com/...
+  extra[ ]          = {},
+}
+
+\volunteer{
+  role              = {Mentor},
+  organisation      = {Markaze Tavanbakhshi},
+  from              = {01/2019},   % format: MM/YYYY  (e.g. 09/2022)
+  to                = {1},   % format: MM/YYYY  |  still doing it? write 1 -> shows "Current"
+  description       = {
+    Mentoring students from under-represented groups who are starting a career in software.
+    Running monthly code-review workshops.
+  },
+  link to institute = {https://www.example.org},   % format: https://www.example.com/...
+}
+
+% =====================================================================
+%  WANT A NEW SECTION (e.g. CONFERENCES, HOBBIES)?  copy this:
+%
+%  \cvsection{CONFERENCES}
+%  \entry{[ 05/2025 ] Istanbul}{Conference name}{What you did there}
+%  \moreline{extra line}            <- optional
+%  \link{https://...}               <- optional
+%
+%  For a section with only plain text:   \cvsection{HOBBIES}  then  \aboutme{text}
+% =====================================================================
+
+\end{document}
